@@ -1,0 +1,159 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spotify Web Player Clone</title>
+
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" crossorigin="anonymous" />
+
+  
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;900&display=swap" rel="stylesheet" />
+
+  
+  <link rel="icon" href="./assets/logo.png" type="image/x-icon" />
+
+  
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="main">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <nav class="nav">
+        <div class="nav-option active">
+          <i class="fa-solid fa-house"></i>
+          <a href="#">Home</a>
+        </div>
+        <div class="nav-option">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <a href="#">Search</a>
+        </div>
+      </nav>
+      <section class="library">
+        <div class="options">
+          <div class="lib-option">
+            <img src="./assets/library_icon.png" alt="Library Icon" />
+            <a href="#">Your Library</a>
+          </div>
+          <div class="icons">
+            <i class="fa-solid fa-plus"></i>
+            <i class="fa-solid fa-arrow-right"></i>
+          </div>
+        </div>
+
+        <div class="lib-box">
+          <div class="box">
+            <p class="box-p1">Create your first playlist</p>
+            <p class="box-p2">It's easy — we'll help you</p>
+            <button class="badge">Create playlist</button>
+          </div>
+          <div class="box">
+            <p class="box-p1">Let's find some podcasts to follow</p>
+            <p class="box-p2">We'll keep you updated on new episodes</p>
+            <button class="badge">Browse podcasts</button>
+          </div>
+        </div>
+      </section>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <header class="sticky-nav">
+        <div class="sticky-nav-icons">
+          <img src="./assets/backward_icon.png" alt="Back" />
+          <img src="./assets/forward_icon.png" class="hide" alt="Forward" />
+        </div>
+        <div class="sticky-nav-options">
+          <button class="badge nav-items hide">Explore Premium</button>
+          <button class="badge nav-items dark-badge">
+            <i class="fa-regular fa-circle-down"></i> Install App
+          </button>
+          <i class="fa-regular fa-user nav-items"></i>
+        </div>
+      </header>
+
+      <!-- Sections -->
+      <section>
+        <h2>Recently Played</h2>
+        <div class="cards-container">
+          <article class="card">
+            <img src="./assets/card1img.jpeg" class="card-img" alt="Top 50 Global" />
+            <h3 class="card-title">Top 50 - Global</h3>
+            <p class="card-info">Your daily update for the most played tracks</p>
+          </article>
+        </div>
+      </section>
+
+      <section>
+        <h2>Trending now near you</h2>
+        <div class="cards-container">
+           
+          <article class="card">
+            <img src="./assets/card3img.jpeg" class="card-img" alt="Trending 2" />
+            <h3 class="card-title">Bollywood Blast</h3>
+            <p class="card-info">Latest Bollywood chartbusters</p>
+          </article>
+          <article class="card">
+            <img src="./assets/card4img.jpeg" class="card-img" alt="Trending 3" />
+            <h3 class="card-title">Indie Picks</h3>
+            <p class="card-info">Fresh sounds from indie artists</p>
+          </article>
+        </div>
+      </section>
+
+      <section>
+        <h2>Featured Charts</h2>
+        <div class="cards-container">
+          <article class="card">
+            <img src="./assets/card5img.jpeg" class="card-img" alt="Top Songs Global" />
+            <h3 class="card-title">Top Songs Global</h3>
+            <p class="card-info">Worldwide trending hits</p>
+          </article>
+          <article class="card">
+            <img src="./assets/card6img.jpeg" class="card-img" alt="Top Songs India" />
+            <h3 class="card-title">Top Songs India</h3>
+            <p class="card-info">India's most streamed songs</p>
+          </article>
+          
+        </div>
+      </section>
+    </main>
+
+    <!-- Music Player -->
+    <footer class="music-player">
+      <div class="album">
+        <img src="./assets/album_picture.jpeg" class="album-img" alt="Album Art" />
+        <div>
+          <p class="track-title">Daylight</p>
+          <p class="artist">David Kushner</p>
+        </div>
+        <div class="hearticons">
+          <img src="./assets/album_icon1.png" alt="Like" />
+          <img src="./assets/album_icon2.png" alt="Options" />
+        </div>
+      </div>
+
+      <div class="player">
+        <div class="player-controls">
+          <i id="playBtn" class="fa-solid fa-circle-play player-control-icon"></i>
+          <img src="./assets/player_icon1.png" alt="Shuffle" />
+          <img src="./assets/player_icon2.png" alt="Previous" />
+          <img src="./assets/player_icon3.png" alt="Play/Pause" />
+          <img src="./assets/player_icon4.png" alt="Next" />
+          <img src="./assets/player_icon5.png" alt="Repeat" />
+        </div>
+        <div class="playback-bar">
+          <span class="curr-time">00:00</span>
+          <input type="range" id="progressBar" min="0" max="100" value="0" class="progress-bar" />
+          <span class="tot-time">03:33</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Optional JS -->
+  <script src="script.js"></script>
+</body>
+</html>
